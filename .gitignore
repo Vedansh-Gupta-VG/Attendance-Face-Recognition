@@ -1,0 +1,14 @@
+# Ignore dataset images
+data/images_db/*
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+.env
+
+# Ignore trained ML models
+models/*.yml
+models/*.pickle
